@@ -1,0 +1,12 @@
+python-dotenv
+langchain
+langchain-groq
+langchain-core
+langchain-community
+uvicorn
+numpy
+pandas
+fastapi
+pydantic
+jinja2
+uvicorn[standard]

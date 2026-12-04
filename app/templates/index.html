@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReelSense · AI movie analyst</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23ffb347%22/><path d=%22M38 28l36 22-36 22z%22 fill=%22%230e0b0a%22/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="spot" id="spot"></div>
+  <header class="top"><span class="logo">Reel<em>Sense</em></span><span class="tag">AI movie analyst</span></header>
+
+  <main>
+    <section class="hero">
+      <h1>What are we <em>watching</em> tonight?</h1>
+      <form id="search" class="search">
+        <input id="q" placeholder="Search a title, or describe a plot you half-remember…" autocomplete="off" maxlength="300" aria-label="Search movies">
+        <button type="button" id="mic" class="icon" aria-label="Search by voice" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        </button>
+        <button type="submit" class="go">Search</button>
+      </form>
+      <button id="describe" class="link" type="button">Analyze my text as a plot description instead</button>
+    </section>
+
+    <section class="shelf" aria-live="polite">
+      <h2 id="shelf-title">Popular picks</h2>
+      <div id="grid" class="grid"></div>
+    </section>
+  </main>
+
+  <div id="sheet" class="sheet" aria-hidden="true">
+    <div class="scrim" id="scrim"></div>
+    <article class="dossier" role="dialog" aria-modal="true" aria-label="Movie analysis">
+      <button id="close" class="close" aria-label="Close">×</button>
+      <div id="dossier-body"></div>
+    </article>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
